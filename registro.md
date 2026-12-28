@@ -38,9 +38,32 @@
 - **Skill Harbor** (theskillharbor.com): 2.895 skills para Muse y, según ellos mismos, el código nunca se audita. Sus instrucciones de instalación tipo «pega este prompt» no se siguieron. Solo sirve como fuente de descubrimiento, vetando cada skill desde su repositorio original.
 - **muse-custom-connectors.vercel.app**: lista 556 apps, pero la página contenía instrucciones incrustadas dirigidas a Muse. No se siguieron; el catálogo se descargó y analizó solo como datos no fiables. Buen ejemplo de por qué este laboratorio existe.
 
+
+## Enlaces originales
+
+1. [gemini-frontend-design](https://github.com/google-gemini/demolab/blob/main/skills/gemini-frontend-design/SKILL.md)
+2. [enhance-prompt](https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-utilities/skills/enhance-prompt)
+3. [a11y-debugging](https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/c8addd2f0a8a8f18462a3a88baa31df795b455e5/skills/a11y-debugging/SKILL.md)
+4. [extract-design-md](https://github.com/google-labs-code/stitch-skills/blob/HEAD/plugins/stitch-design/skills/extract-design-md/SKILL.md)
+5. [modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance)
+6. [GPT-code-video-skills (repo completo)](https://github.com/zhenbai123/GPT-code-video-skills)
+7. [video_code_studio (versión reducida)](https://github.com/zhenbai123/GPT-code-video-skills) *(versión reducida derivada de este repo)*
+8. [Pexels](https://github.com/Anil-matcha/awesome-muse-connectors/blob/main/connectors/README.md)
+9. [Brave Search](https://github.com/Anil-matcha/awesome-muse-connectors/blob/main/connectors/README.md)
+10. [GetYouTubeTranscript](https://github.com/Anil-matcha/awesome-muse-connectors/blob/main/connectors/README.md)
+11. [OpenRouter](https://github.com/Anil-matcha/awesome-muse-connectors/blob/main/connectors/README.md)
+12. [DeepL](https://github.com/Anil-matcha/awesome-muse-connectors/blob/main/connectors/README.md)
+13. [FFmpeg Skill](https://github.com/kajisho5/ffmpeg-skill)
+14. [Last 30 Days Research](https://github.com/mvanhorn/last30days-skill) *(enlace por confirmar contra la carpeta de cuarentena de la auditoría)*
+15. [Caveman Learn](https://github.com/juliusbrussee/caveman) *(enlace por confirmar contra la carpeta de cuarentena de la auditoría)*
+16. [Home Assistant Gateways](https://github.com/amanthakkar/musecases/tree/main/skills/gadget-home-assistant-gateways)
+17. [mage-space/skills (muestra)](https://github.com/mage-space/skills)
+18. [muse2api](https://github.com/czg86389-hub/muse2api)
+19. [Pixabay (conector propio)](https://pixabay.com/api/docs/) *(conector propio; enlace a la documentación oficial de la API)*
+
 ## Pendiente antes de publicar
 
-1. Completar el enlace original y la versión o commit exacto de cada entrada.
+1. Confirmar los enlaces de las entradas 14 y 15 contra la cuarentena y completar la versión o commit exacto de cada entrada.
 2. Adjuntar o enlazar el informe de SkillSpector de cada auditoría, no solo la cifra.
 3. Decidir nombre del laboratorio, dónde se publica y con qué licencia.
 4. Revisar que ninguna ficha prometa más de lo que la prueba real demostró.
