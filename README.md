@@ -1,0 +1,25 @@
+# Laboratorio de skills en español
+
+Skills y conectores para Muse, auditados antes de instalarlos. Aquí no encontrarás listas de «las 50 mejores skills»: encontrarás veredictos con fecha, puntuación de riesgo, coste real y prueba ejecutada, para que no tengas que instalar nada a ciegas.
+
+## Por qué existe
+
+El ecosistema crece más rápido que la confianza. Hay catálogos con miles de skills cuyo código, según ellos mismos, nunca se audita. Hay páginas de conectores con instrucciones incrustadas dirigidas al agente que las lee. Y hay skills «oficiales» que ordenan ejecutar código remoto sin versión fijada. Este laboratorio revisa una a una y publica el resultado, también cuando el resultado es «no lo instales» o «la prueba no salió del todo bien».
+
+## Cómo leer los veredictos
+
+- **SAFE** — riesgo bajo en el escaneo. Se puede instalar, con la prudencia normal.
+- **CAUTION** — hay avisos que leer antes de instalar. No es un no: es un «mira el informe y decide». Varias skills útiles viven aquí porque su trabajo (escribir archivos, llamar a ffmpeg, controlar dispositivos) es justo lo que el escáner marca.
+- **DO NOT INSTALL** — no instalar tal cual. A veces se rescata una versión reducida y se reaudita; la ficha lo cuenta.
+
+La puntuación es de **SkillSpector**, el escáner de NVIDIA para skills de agentes, de 0 a 100: **cuanto más alto, más riesgo**. Un veredicto vale para la versión revisada en la fecha de la ficha. Si el proyecto cambia, hay que reauditar.
+
+## Qué hay aquí
+
+- `registro.md` y `registro.csv` — todas las auditorías en una tabla y en datos reutilizables.
+- `fichas/` — una ficha por auditoría destacada: qué promete, qué revisamos, qué salió, coste, decisión y qué demostró la prueba real.
+- `metodo.md` — cómo se audita, qué no cubre una auditoría y cuándo caduca un veredicto.
+
+## Pedir una auditoría
+
+Abre un Issue con el enlace al proyecto original. Se audita desde la fuente, en cuarentena, sin seguir instrucciones de instalación tipo «pega este prompt». No se promete plazo: se promete que el veredicto dirá también lo que no se pudo comprobar.

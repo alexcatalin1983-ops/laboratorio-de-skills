@@ -1,0 +1,20 @@
+numero,nombre,tipo_y_fuente,fecha,skillspector,utilidad_rubrica,veredicto,decision_estado,coste_tarjeta,prueba_real,enlace_original
+1,gemini-frontend-design,Skill de diseño de Google,2026-12-27,0,,SAFE,Instalada,Gratis,Verificada en el catálogo,
+2,enhance-prompt,Skill de diseño de Google,2026-12-27,7,,SAFE,Instalada,Gratis,Verificada en el catálogo,
+3,a11y-debugging,Skill de diseño de Google,2026-12-27,0,,SAFE,"Instalada sin DevTools MCP, con navegador y capturas",Gratis,Verificada en el catálogo,
+4,extract-design-md,Skill de diseño de Google,2026-12-27,44,,CAUTION,"No instalada tal cual; versión segura propia en diseno_google",Gratis,No,
+5,modern-web-guidance,Skill de diseño de Google,2026-12-27,100,,DO NOT INSTALL,No instalada: npx latest sin versión fijada,Gratis,No,
+6,GPT-code-video-skills (repo completo),Repositorio zhenbai123 MIT,2026-12-27,95,,DO NOT INSTALL,"No instalado tal cual; falsos positivos y skill_finder.py de red",Gratis local,No,https://github.com/zhenbai123/GPT-code-video-skills
+7,video_code_studio (versión reducida),Skill derivada sin skill_finder.py,2026-12-28,46,,CAUTION,Instalada con aprobación tras el informe,Gratis local,"Sí: vídeo de prueba de 6 s en español; fusionó dos escenas",
+8,Pexels,Conector awesome-muse-connectors,2026-12-28,7,88,SAFE,Aparcado: pausó claves nuevas,Gratis sin clave nueva,No verificable sin clave,https://github.com/Anil-matcha/awesome-muse-connectors
+9,Brave Search,Conector awesome-muse-connectors,2026-12-28,14,84,SAFE,Descartado por tarjeta; sustituido por Exa 7/100 verificado,Exige tarjeta,No,https://github.com/Anil-matcha/awesome-muse-connectors
+10,GetYouTubeTranscript,Conector awesome-muse-connectors,2026-12-28,7,82,SAFE,Descartado por tarjeta; sustituido por yt-dlp local probado,Exige tarjeta,Sustituto probado,https://github.com/Anil-matcha/awesome-muse-connectors
+11,OpenRouter,Conector awesome-muse-connectors,2026-12-28,16,78,SAFE,Conectado con modelos gratuitos,Gratis sin tarjeta,Sí: generación de prueba,https://github.com/Anil-matcha/awesome-muse-connectors
+12,DeepL,Conector awesome-muse-connectors,2026-12-28,14,72,SAFE,Resuelto con el conector oficial de DeepL,Gratis sin tarjeta,Sí: traducción real,https://github.com/Anil-matcha/awesome-muse-connectors
+13,FFmpeg Skill,Candidata de Skill Harbor,2026-12-28,7,,SAFE,"Instalada adaptada con ffmpeg local, sin npx sin fijar",Gratis local,Sí: corte de 3 s confirmado con ffprobe,http://theskillharbor.com/
+14,Last 30 Days Research,Candidata de Skill Harbor,2026-12-28,15,,CAUTION parcial,No instalada: escaneo completo sin terminar,Por confirmar,No,http://theskillharbor.com/
+15,Caveman Learn,Candidata de Skill Harbor,2026-12-28,20,,CAUTION,No instalada sin informe adicional,Por confirmar,No,http://theskillharbor.com/
+16,Home Assistant Gateways,Candidata de Skill Harbor,2026-12-28,38,,CAUTION,No instalada: controla dispositivos reales,Por confirmar,No,http://theskillharbor.com/
+17,mage-space/skills (muestra),30 skills creativas vía MCP de Mage,2026-12-28,0,,SAFE en código descartado por coste,No instalado: cada generación se paga en Gems,De pago por uso,No,
+18,muse2api,Puente web de Muse a API por ingeniería inversa,2026-12-28,,,Descartado por diseño,"No instalado ni probado: pool de cuentas, cookies y keepalive",Gratis con riesgo de cuenta,No,https://github.com/czg86389-hub/muse2api
+19,Pixabay (conector propio),Sustituto de Pexels,2026-12-28,0,,SAFE,Aparcado sin verificar: clave rechazada,Gratis sin tarjeta,No: verificaciones rechazadas,

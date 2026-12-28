@@ -1,0 +1,46 @@
+# Registro de auditorías
+
+
+## Cómo leer este registro
+
+- **SkillSpector** puntúa el riesgo de 0 a 100: **cuanto más alto, peor**. SAFE es riesgo bajo, CAUTION exige leer el informe antes de instalar y DO NOT INSTALL significa no instalar tal cual.
+- La **rúbrica de utilidad** (cuando aparece) puntúa de 0 a 100 lo contrario: **cuanto más alto, más útil**. No mezclar ambas cifras.
+- Un veredicto vale para la versión revisada en esa fecha. Si el proyecto cambia, hay que reauditar.
+- Método: descarga en cuarentena, escaneo estático con SkillSpector, inspección de lo que el escáner marca (separando falsos positivos de riesgos reales), comprobación de coste y tarjeta, y prueba real solo tras aprobación.
+
+## Registro
+
+| # | Nombre | Tipo y fuente | Fecha | SkillSpector | Veredicto | Decisión y estado | Coste / tarjeta | Prueba real |
+|---|---|---|---|---|---|---|---|---|
+| 1 | gemini-frontend-design | Skill de diseño de Google | 2026-12-27 | 0/100 | SAFE | Instalada | Gratis | Verificada en el catálogo de skills |
+| 2 | enhance-prompt | Skill de diseño de Google | 2026-12-27 | 7/100 | SAFE | Instalada | Gratis | Verificada en el catálogo |
+| 3 | a11y-debugging | Skill de diseño de Google | 2026-12-27 | 0/100 | SAFE | Instalada, sin Chrome DevTools MCP: se aplica con navegador y capturas | Gratis | Verificada en el catálogo |
+| 4 | extract-design-md | Skill de diseño de Google | 2026-12-27 | 44/100 | CAUTION | No instalada tal cual, por su script de extracción en vivo; se hizo versión segura propia dentro de diseno_google | Gratis | No |
+| 5 | modern-web-guidance | Skill de diseño de Google | 2026-12-27 | 100/100 | DO NOT INSTALL | No instalada: ordena ejecutar su paquete con npx y etiqueta latest sin versión fijada | Gratis | No |
+| 6 | GPT-code-video-skills (repo completo) | Repositorio de zhenbai123, MIT | 2026-12-27 | 95/100 | DO NOT INSTALL | No instalado tal cual; gran parte eran falsos positivos, pero incluía skill_finder.py buscando en vivo en la API de GitHub | Gratis, local | No |
+| 7 | video_code_studio (versión reducida) | Skill derivada del anterior, sin skill_finder.py y en español | 2026-12-28 | 46/100 | CAUTION | Instalada con aprobación tras ver el informe | Gratis, local con ffmpeg | Sí: analizó en español un vídeo de prueba de 6 s; fusionó dos escenas claras en un clip, así que su detección de cortes debe revisarse con vídeos reales |
+| 8 | Pexels | Conector del catálogo awesome-muse-connectors | 2026-12-28 | 7/100 (utilidad 88/100) | SAFE | Aparcado: Pexels pausó la emisión de claves nuevas en diciembre | Gratis, pero sin clave nueva | No se pudo verificar sin clave |
+| 9 | Brave Search | Conector del catálogo awesome-muse-connectors | 2026-12-28 | 14/100 (utilidad 84/100) | SAFE | Descartado: eliminó el plan gratuito y su crédito mensual exige tarjeta. Sustituido por Exa (7/100 SAFE, verificado con búsqueda real, sin tarjeta) | Exige tarjeta | No |
+| 10 | GetYouTubeTranscript | Conector del catálogo awesome-muse-connectors | 2026-12-28 | 7/100 (utilidad 82/100) | SAFE | Descartado por pedir tarjeta. Sustituido por yt-dlp en local, probado bajando subtítulos en español | Exige tarjeta | Sustituto sí probado |
+| 11 | OpenRouter | Conector del catálogo awesome-muse-connectors | 2026-12-28 | 16/100 (utilidad 78/100) | SAFE | Conectado como descargador de texto con modelos gratuitos | Gratis, sin tarjeta | Sí: cuenta gratuita verificada y generación de prueba correcta |
+| 12 | DeepL | Conector del catálogo awesome-muse-connectors | 2026-12-28 | 14/100 (utilidad 72/100) | SAFE | La vía de clave personalizada falló repetidamente; resuelto con el conector oficial de DeepL en Muse | Gratis, sin tarjeta | Sí: traducción real verificada con el conector oficial |
+| 13 | FFmpeg Skill | Candidata de Skill Harbor, desde su repo original | 2026-12-28 | 7/100 | SAFE | Instalada adaptada: recetas con el ffmpeg local, sin el binario propio ni el npx sin fijar que pedía la original | Gratis, local | Sí: cortó 3 s de un vídeo y ffprobe confirmó la duración |
+| 14 | Last 30 Days Research | Candidata de Skill Harbor | 2026-12-28 | 15/100 en su SKILL.md | CAUTION (parcial) | No instalada: escaneo completo sin terminar (carpeta de 20 MB y 216 archivos) | Por confirmar | No |
+| 15 | Caveman Learn | Candidata de Skill Harbor | 2026-12-28 | 20/100 | CAUTION | No instalada sin informe adicional | Por confirmar | No |
+| 16 | Home Assistant Gateways | Candidata de Skill Harbor | 2026-12-28 | 38/100 | CAUTION | No instalada; controla dispositivos reales, exige informe y límites claros | Por confirmar | No |
+| 17 | mage-space/skills (muestra) | 30 skills creativas vía conector MCP de Mage | 2026-12-28 | 0/100 en la muestra | SAFE en código, descartado por coste | No instalado: cada generación se paga en Gems de una cuenta Mage. En cuarentena, sin ejecutar su npx | De pago por uso | No |
+| 18 | muse2api | Puente que convierte la web de Muse en API compatible con OpenAI, por ingeniería inversa | 2026-12-28 | Sin escaneo: revisado solo como texto | Descartado por diseño | No instalado ni probado: navegador sin cabeza, gestión de sesiones y cookies, pool de múltiples cuentas con rotación para esquivar límites y keepalive de sesiones. Pone en riesgo la cuenta | Gratis, pero con riesgo de cuenta | No |
+| 19 | Pixabay (conector propio) | Sustituto de Pexels para fotos y vídeos de stock | 2026-12-28 | 0/100 | SAFE | Aparcado sin verificar: su servidor rechazó la clave guardada, también regenerada | Gratis, sin tarjeta | No: verificaciones reales rechazadas |
+
+## Catálogos revisados como fuente de descubrimiento
+
+- **awesome-muse-connectors** (GitHub, Anil-matcha): catálogo comunitario no oficial de 150 conectores y 13 plantillas. Útil para descubrir, no como garantía: cada candidato se escanea antes de tocarlo. En domótica, diez conectores salieron CAUTION (35–49/100) porque controlan dispositivos reales; en finanzas, Alpha Vantage (7/100), Equibles (15/100) y Wise solo lectura (7/100) salieron SAFE, y BankBridge DO NOT INSTALL (54/100) por dar acceso a bancos vía un tercero desconocido.
+- **Skill Harbor** (theskillharbor.com): 2.895 skills para Muse y, según ellos mismos, el código nunca se audita. Sus instrucciones de instalación tipo «pega este prompt» no se siguieron. Solo sirve como fuente de descubrimiento, vetando cada skill desde su repositorio original.
+- **muse-custom-connectors.vercel.app**: lista 556 apps, pero la página contenía instrucciones incrustadas dirigidas a Muse. No se siguieron; el catálogo se descargó y analizó solo como datos no fiables. Buen ejemplo de por qué este laboratorio existe.
+
+## Pendiente antes de publicar
+
+1. Completar el enlace original y la versión o commit exacto de cada entrada.
+2. Adjuntar o enlazar el informe de SkillSpector de cada auditoría, no solo la cifra.
+3. Decidir nombre del laboratorio, dónde se publica y con qué licencia.
+4. Revisar que ninguna ficha prometa más de lo que la prueba real demostró.
