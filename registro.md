@@ -43,6 +43,10 @@
 | 28 | Microsoft MarkItDown | Utilidad de Microsoft para convertir archivos a Markdown | 2026-12-28 | 31 en paquete principal/100 | CAUTION | No instalado: candidato con extras mínimos locales, sin [all], sin Docker latest y sin extras de nube; sanear entradas. [Artículo](articulos/lista-viral-7-proyectos-mas-chatterbox-auditados.md) | Gratis, MIT, sin tarjeta; Azure opcional de pago | No: código leído, no ejecutado |
 | 29 | muse-video-prompt-skill | Skill de masonmosen para prompts de Muse Video 2 | 2026-12-28 | 20/100 | SAFE | No instalada: helper solo ffprobe/ffmpeg local; candidata para vídeos funny con aprobación. [Artículo](articulos/lista-viral-7-proyectos-mas-chatterbox-auditados.md) | Gratis, MIT, sin tarjeta | No: casos del autor no reproducidos |
 | 30 | Chatterbox | TTS multilingüe de resemble-ai con Turbo/Nano en inglés | 2026-12-28 | 34/100 | CAUTION | No instalado y sin audio: proyecto retirado sin mantenimiento, torch.load sin weights_only, dependencia git @master, pesos de Hugging Face y modelo ES de 500M no viable con la RAM disponible auditada. [Artículo](articulos/lista-viral-7-proyectos-mas-chatterbox-auditados.md) | Gratis, MIT, sin tarjeta | No: no se generó muestra |
+| 31 | google-colab-cli | CLI oficial de Google para Colab CPU/GPU/TPU | 2026-12-28 | 100 superficie; 22 la skill sola | CAUTION | No instalado: scopes OAuth amplios (cloud-platform, drive.file), código y datos salen a Google, GPU gratuita no garantizada y SSH en gratuito prohibido por la FAQ. [Artículo](articulos/otra-lista-viral-4-proyectos-auditados.md) | Gratis sin tarjeta; Pro opcional de pago | No: ni login ni petición de GPU |
+| 32 | chrome-devtools-mcp | MCP oficial de ChromeDevTools para controlar Chrome | 2026-12-28 | 100 superficie | CAUTION condicionado | No instalado: control total del navegador, telemetría y CrUX activos por defecto y npx @latest en sus skills; solo fijado, aislado y con telemetría apagada. [Artículo](articulos/otra-lista-viral-4-proyectos-auditados.md) | Gratis, sin cuenta ni tarjeta | No: servidor no ejecutado |
+| 33 | muse-xkit | Lectura de X sin cuenta vía intermediarios | 2026-12-28 | 100 | CAUTION | No instalado tal cual: sin cookies de X, pero lee vía FxEmbed/Nitter y niveles sin clave de terceros, difunde cada búsqueda a 7+ servicios y choca con los términos de X. [Artículo](articulos/otra-lista-viral-4-proyectos-auditados.md) | Gratis sin tarjeta; gastos ocultos opt-in | No: no ejecutado contra X |
+| 34 | ui-ux-pro-max-skill | Skill de diseño anti estética IA con base de datos local | 2026-12-28 | 58 principal; 100 subskill design | DO NOT INSTALL el paquete | No instalado: el instalador mete 7 skills, una pide claves de APIs de imagen y el repo trae MCP @latest preaprobados; solo la principal reducida sería CAUTION. [Artículo](articulos/otra-lista-viral-4-proyectos-auditados.md) | Principal gratis MIT; design con claves de pago potencial | No: buscador no ejecutado |
 
 ## Catálogos revisados como fuente de descubrimiento
 
@@ -84,6 +88,11 @@
 28. [Microsoft MarkItDown](https://github.com/microsoft/markitdown) *(commit auditado: `3ad018d01cdd2227f8e0942c18b199df547503b5`)*
 29. [muse-video-prompt-skill](https://github.com/masonmosen/muse-video-prompt-skill) *(commit auditado: `fa972597fb282f396078c84d54709ec4e88291e5`)*
 30. [Chatterbox](https://github.com/resemble-ai/chatterbox) *(commit auditado: `cc812d31d4a9b05452a1b906b086f5417a4cbd4a`)*
+
+31. [google-colab-cli](https://github.com/googlecolab/google-colab-cli) *(commit auditado: `8ba63ff1702dc15a7ac47bf68d187ca826f1d9b7`)*
+32. [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) *(commit auditado: `82a3d7e4468ecdb07bdbb6e53fcf49a0188776f8`)*
+33. [muse-xkit](https://github.com/Jonnyhlkw/muse-xkit) *(commit auditado: `72602c6dbecf3ae7927119e6e5e00788a8701705`)*
+34. [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) *(commit auditado: `336a501bafa5d34c3d91f39b45d35636d410252b`)*
 
 ## Pendiente de completar
 

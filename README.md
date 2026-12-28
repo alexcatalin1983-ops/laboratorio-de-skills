@@ -23,6 +23,8 @@ La puntuación es de **SkillSpector**, el escáner de NVIDIA para skills de agen
 
 ## Últimos artículos
 
+- [Otra lista viral auditada: GPU gratis, control del navegador, leer X sin cuenta y diseño anti-IA](articulos/otra-lista-viral-4-proyectos-auditados.md) — ninguno SAFE tal cual: permisos amplios, telemetría por defecto, intermediarios y un instalador que mete de más.
+
 - [Lista viral auditada: 7 proyectos (y Chatterbox) antes de instalar nada](articulos/lista-viral-7-proyectos-mas-chatterbox-auditados.md) — dos SAFE, un DO NOT INSTALL por sesiones y cookies, y una voz en español que hoy no cabe en esta máquina.
 
 - [Las skills oficiales de Remotion: no instales el paquete entero](articulos/remotion-skills-oficiales-no-instales-el-paquete-entero.md) — 11 skills tranquilas y 3 para leer con lupa; una puede iniciar la compra de una licencia.
