@@ -31,6 +31,9 @@
 | 17 | mage-space/skills (muestra) | 30 skills creativas vía conector MCP de Mage | 2026-12-28 | 0/100 en la muestra | SAFE en código, descartado por coste | No instalado: cada generación se paga en Gems de una cuenta Mage. En cuarentena, sin ejecutar su npx | De pago por uso | No |
 | 18 | muse2api | Puente que convierte la web de Muse en API compatible con OpenAI, por ingeniería inversa | 2026-12-28 | Sin escaneo: revisado solo como texto | Descartado por diseño | No instalado ni probado: navegador sin cabeza, gestión de sesiones y cookies, pool de múltiples cuentas con rotación para esquivar límites y keepalive de sesiones. Pone en riesgo la cuenta | Gratis, pero con riesgo de cuenta | No |
 | 19 | Pixabay (conector propio) | Sustituto de Pexels para fotos y vídeos de stock | 2026-12-28 | 0/100 | SAFE | Aparcado sin verificar: su servidor rechazó la clave guardada, también regenerada | Gratis, sin tarjeta | No: verificaciones reales rechazadas |
+| 20 | Remotion Agent Skills (14 skills oficiales) | Skills oficiales de Remotion para vídeo con código | 2026-12-28 | 0–12/100 en 11 skills; 67, 99 y 100/100 en maps, best-practices y markup | CAUTION selectivo | No instalado el paquete entero: instalar solo las necesarias. Markup añade paquetes con `npx remotion add`, las técnicas de mapas piden claves de API en código y la skill de licencia puede iniciar una compra. [Artículo](articulos/remotion-skills-oficiales-no-instales-el-paquete-entero.md) | Gratis para personas y equipos de hasta 3; licencia de pago para organizaciones mayores | No: auditoría documental y escaneo, sin ejecutar npx |
+| 21 | xlsx (Anthropic) | Skill oficial de Anthropic para hojas de cálculo | 2026-12-28 | 42/100 | CAUTION | No instalada: 12 scripts, recalcula con LibreOffice como subproceso y en entornos restringidos compila un shim en C; sin llamadas de red encontradas. [Artículo](articulos/xlsx-de-anthropic-la-hoja-de-calculo-que-compila-c.md) | Gratis, Apache 2.0, sin tarjeta | No: scripts leídos, no ejecutados |
+| 22 | token-optimization | Skill de bm629/agent-skills para ahorrar tokens | 2026-12-28 | 75/100 | CAUTION | No instalada tal cual: el 75/100 es casi todo falso positivo (solo texto, sin scripts ni red), pero pesa casi 8.000 palabras y puede comerse su propio ahorro. [Artículo](articulos/token-optimization-la-skill-para-ahorrar-tokens-que-pesa-8000-palabras.md) | Gratis, MIT, sin tarjeta | Documental y de medición: tamaño contado, sin medir ahorro real |
 
 ## Catálogos revisados como fuente de descubrimiento
 
@@ -60,6 +63,9 @@
 17. [mage-space/skills (muestra)](https://github.com/mage-space/skills)
 18. [muse2api](https://github.com/czg86389-hub/muse2api)
 19. [Pixabay (conector propio)](https://pixabay.com/api/docs/) *(conector propio; enlace a la documentación oficial de la API)*
+20. [Remotion Agent Skills](https://github.com/remotion-dev/skills) *(commit auditado: `2d814248b8204fd4ee081ec67a8d334f020a3b88`)*
+21. [xlsx (Anthropic)](https://github.com/anthropics/skills/tree/main/skills/xlsx) *(commit auditado: `719bc4d770751e89b8937629f83a2f87bcdef070`)*
+22. [token-optimization](https://github.com/bm629/agent-skills/tree/main/skills/token-optimization) *(commit auditado: `7f3a7ecc18621deac40b5c366bcceeb84089d912`)*
 
 ## Pendiente de completar
 

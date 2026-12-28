@@ -17,8 +17,15 @@ La puntuación es de **SkillSpector**, el escáner de NVIDIA para skills de agen
 ## Qué hay aquí
 
 - `registro.md` y `registro.csv` — todas las auditorías en una tabla y en datos reutilizables.
+- `articulos/` — artículos de auditoría con el detalle completo: qué promete, qué revisamos, riesgos reales frente a falsos positivos, coste, veredicto y qué demostró la prueba real.
 - `fichas/` — una ficha por auditoría destacada: qué promete, qué revisamos, qué salió, coste, decisión y qué demostró la prueba real.
 - `metodo.md` — cómo se audita, qué no cubre una auditoría y cuándo caduca un veredicto.
+
+## Últimos artículos
+
+- [Las skills oficiales de Remotion: no instales el paquete entero](articulos/remotion-skills-oficiales-no-instales-el-paquete-entero.md) — 11 skills tranquilas y 3 para leer con lupa; una puede iniciar la compra de una licencia.
+- [La skill xlsx de Anthropic: la hoja de cálculo que compila C en tu máquina](articulos/xlsx-de-anthropic-la-hoja-de-calculo-que-compila-c.md) — fórmulas vivas y recálculo obligatorio, con 12 scripts que conviene conocer antes.
+- [La skill para ahorrar tokens que pesa casi 8.000 palabras](articulos/token-optimization-la-skill-para-ahorrar-tokens-que-pesa-8000-palabras.md) — el escáner la marca 75/100 por falsos positivos; el problema real es aritmética.
 
 ## Pedir una auditoría
 
