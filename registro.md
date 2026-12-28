@@ -61,9 +61,8 @@
 18. [muse2api](https://github.com/czg86389-hub/muse2api)
 19. [Pixabay (conector propio)](https://pixabay.com/api/docs/) *(conector propio; enlace a la documentación oficial de la API)*
 
-## Pendiente antes de publicar
+## Pendiente de completar
 
 1. Confirmar los enlaces de las entradas 14 y 15 contra la cuarentena y completar la versión o commit exacto de cada entrada.
 2. Adjuntar o enlazar el informe de SkillSpector de cada auditoría, no solo la cifra.
-3. Decidir nombre del laboratorio, dónde se publica y con qué licencia.
-4. Revisar que ninguna ficha prometa más de lo que la prueba real demostró.
+3. Revisar que ninguna ficha prometa más de lo que la prueba real demostró.
