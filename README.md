@@ -23,6 +23,8 @@ La puntuación es de **SkillSpector**, el escáner de NVIDIA para skills de agen
 
 ## Últimos artículos
 
+- [Lista viral auditada: 7 proyectos (y Chatterbox) antes de instalar nada](articulos/lista-viral-7-proyectos-mas-chatterbox-auditados.md) — dos SAFE, un DO NOT INSTALL por sesiones y cookies, y una voz en español que hoy no cabe en esta máquina.
+
 - [Las skills oficiales de Remotion: no instales el paquete entero](articulos/remotion-skills-oficiales-no-instales-el-paquete-entero.md) — 11 skills tranquilas y 3 para leer con lupa; una puede iniciar la compra de una licencia.
 - [La skill xlsx de Anthropic: la hoja de cálculo que compila C en tu máquina](articulos/xlsx-de-anthropic-la-hoja-de-calculo-que-compila-c.md) — fórmulas vivas y recálculo obligatorio, con 12 scripts que conviene conocer antes.
 - [La skill para ahorrar tokens que pesa casi 8.000 palabras](articulos/token-optimization-la-skill-para-ahorrar-tokens-que-pesa-8000-palabras.md) — el escáner la marca 75/100 por falsos positivos; el problema real es aritmética.

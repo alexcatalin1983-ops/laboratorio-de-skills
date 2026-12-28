@@ -35,6 +35,15 @@
 | 21 | xlsx (Anthropic) | Skill oficial de Anthropic para hojas de cálculo | 2026-12-28 | 42/100 | CAUTION | No instalada: 12 scripts, recalcula con LibreOffice como subproceso y en entornos restringidos compila un shim en C; sin llamadas de red encontradas. [Artículo](articulos/xlsx-de-anthropic-la-hoja-de-calculo-que-compila-c.md) | Gratis, Apache 2.0, sin tarjeta | No: scripts leídos, no ejecutados |
 | 22 | token-optimization | Skill de bm629/agent-skills para ahorrar tokens | 2026-12-28 | 75/100 | CAUTION | No instalada tal cual: el 75/100 es casi todo falso positivo (solo texto, sin scripts ni red), pero pesa casi 8.000 palabras y puede comerse su propio ahorro. [Artículo](articulos/token-optimization-la-skill-para-ahorrar-tokens-que-pesa-8000-palabras.md) | Gratis, MIT, sin tarjeta | Documental y de medición: tamaño contado, sin medir ahorro real |
 
+| 23 | find-skills | Skill de vercel-labs/skills para descubrir e instalar skills | 2026-12-28 | 20/100 | CAUTION de uso | No instalada tal cual: solo texto, pero ordena npx skills sin versión fijada e instalar candidatas; usar solo para descubrir y escanear antes. [Artículo](articulos/lista-viral-7-proyectos-mas-chatterbox-auditados.md) | Gratis, MIT, sin tarjeta | No: auditoría documental y escaneo |
+| 24 | muse-active-learning | Skill de shuo4476-ship-it para aprendizaje autónomo con confirmación | 2026-12-28 | 0/100 | SAFE | No instalada: solo texto y plantillas; candidata a adaptar al español y a nuestras reglas. [Artículo](articulos/lista-viral-7-proyectos-mas-chatterbox-auditados.md) | Gratis, MIT, sin tarjeta | No: auditoría documental y escaneo |
+| 25 | HyperFrames | Framework y skills de heygen-com para vídeo desde HTML | 2026-12-28 | 100 en superficie instalable; escaneo de skills sin terminar en 300 s | DO NOT INSTALL el paquete entero | No instalado: npx sin fijar, aviso de uso, cuenta HeyGen, Pro y créditos en plantillas/media/nube; reauditar pieza concreta si encaja. [Artículo](articulos/lista-viral-7-proyectos-mas-chatterbox-auditados.md) | Núcleo Apache 2.0 gratis; Pro/créditos en funciones | No: escaneo parcial documentado |
+| 26 | Lieflat Less AI Tone | Skill de larashero3-dotcom para quitar tono de IA en chino | 2026-12-28 | 17/100 | CAUTION por licencia y encaje | No instalada: código local sin red encontrada, pero CC BY-NC 4.0 con licencia comercial de pago y reglas para chino, no español. [Artículo](articulos/lista-viral-7-proyectos-mas-chatterbox-auditados.md) | Gratis no comercial; comercial de pago | No: scripts leídos, no ejecutados |
+| 27 | Agent Reach | Herramienta de Panniantong para leer redes y plataformas con sesiones | 2026-12-28 | 100/100 | DO NOT INSTALL | No instalado: reutiliza cookies de sesión, guarda claves/proxy/token y promociona proxies anti-bot. [Artículo](articulos/lista-viral-7-proyectos-mas-chatterbox-auditados.md) | Gratis MIT local; claves/proxies opcionales | No |
+| 28 | Microsoft MarkItDown | Utilidad de Microsoft para convertir archivos a Markdown | 2026-12-28 | 31 en paquete principal/100 | CAUTION | No instalado: candidato con extras mínimos locales, sin [all], sin Docker latest y sin extras de nube; sanear entradas. [Artículo](articulos/lista-viral-7-proyectos-mas-chatterbox-auditados.md) | Gratis, MIT, sin tarjeta; Azure opcional de pago | No: código leído, no ejecutado |
+| 29 | muse-video-prompt-skill | Skill de masonmosen para prompts de Muse Video 2 | 2026-12-28 | 20/100 | SAFE | No instalada: helper solo ffprobe/ffmpeg local; candidata para vídeos funny con aprobación. [Artículo](articulos/lista-viral-7-proyectos-mas-chatterbox-auditados.md) | Gratis, MIT, sin tarjeta | No: casos del autor no reproducidos |
+| 30 | Chatterbox | TTS multilingüe de resemble-ai con Turbo/Nano en inglés | 2026-12-28 | 34/100 | CAUTION | No instalado y sin audio: proyecto retirado sin mantenimiento, torch.load sin weights_only, dependencia git @master, pesos de Hugging Face y modelo ES de 500M no viable con la RAM disponible auditada. [Artículo](articulos/lista-viral-7-proyectos-mas-chatterbox-auditados.md) | Gratis, MIT, sin tarjeta | No: no se generó muestra |
+
 ## Catálogos revisados como fuente de descubrimiento
 
 - **awesome-muse-connectors** (GitHub, Anil-matcha): catálogo comunitario no oficial de 150 conectores y 13 plantillas. Útil para descubrir, no como garantía: cada candidato se escanea antes de tocarlo. En domótica, diez conectores salieron CAUTION (35–49/100) porque controlan dispositivos reales; en finanzas, Alpha Vantage (7/100), Equibles (15/100) y Wise solo lectura (7/100) salieron SAFE, y BankBridge DO NOT INSTALL (54/100) por dar acceso a bancos vía un tercero desconocido.
@@ -66,6 +75,15 @@
 20. [Remotion Agent Skills](https://github.com/remotion-dev/skills) *(commit auditado: `2d814248b8204fd4ee081ec67a8d334f020a3b88`)*
 21. [xlsx (Anthropic)](https://github.com/anthropics/skills/tree/main/skills/xlsx) *(commit auditado: `719bc4d770751e89b8937629f83a2f87bcdef070`)*
 22. [token-optimization](https://github.com/bm629/agent-skills/tree/main/skills/token-optimization) *(commit auditado: `7f3a7ecc18621deac40b5c366bcceeb84089d912`)*
+
+23. [find-skills](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) *(commit auditado: `cf40f6eb937e8ec9212250622e95d59b276f6802`)*
+24. [muse-active-learning](https://github.com/shuo4476-ship-it/muse-active-learning) *(commit auditado: `368da72afaf21b1b34bb2b603318d2a4eac06626`)*
+25. [HyperFrames](https://github.com/heygen-com/hyperframes) *(commit auditado: `1534b242dbb62075e0b7e5c0a03e8c6ecceb045c`)*
+26. [Lieflat Less AI Tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone) *(commit auditado: `fe77df00a27cf94428632ad449a4aecdcb83db41`)*
+27. [Agent Reach](https://github.com/Panniantong/Agent-Reach) *(commit auditado: `6b0b283ef90c6078ba1e49d84bfd8b1b24b05722`)*
+28. [Microsoft MarkItDown](https://github.com/microsoft/markitdown) *(commit auditado: `3ad018d01cdd2227f8e0942c18b199df547503b5`)*
+29. [muse-video-prompt-skill](https://github.com/masonmosen/muse-video-prompt-skill) *(commit auditado: `fa972597fb282f396078c84d54709ec4e88291e5`)*
+30. [Chatterbox](https://github.com/resemble-ai/chatterbox) *(commit auditado: `cc812d31d4a9b05452a1b906b086f5417a4cbd4a`)*
 
 ## Pendiente de completar
 
