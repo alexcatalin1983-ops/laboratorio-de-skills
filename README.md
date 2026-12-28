@@ -23,6 +23,8 @@ La puntuación es de **SkillSpector**, el escáner de NVIDIA para skills de agen
 
 ## Últimos artículos
 
+- [22.816 prompts de vídeo: qué hay de verdad tras la cifra](articulos/prompts-de-video-22816-que-hay-de-verdad.md) — 14.772 prompts únicos, un enlace viral que no existe y por qué replicar no es lo mismo que inspirarse.
+
 - [Otra lista viral auditada: GPU gratis, control del navegador, leer X sin cuenta y diseño anti-IA](articulos/otra-lista-viral-4-proyectos-auditados.md) — ninguno SAFE tal cual: permisos amplios, telemetría por defecto, intermediarios y un instalador que mete de más.
 
 - [Lista viral auditada: 7 proyectos (y Chatterbox) antes de instalar nada](articulos/lista-viral-7-proyectos-mas-chatterbox-auditados.md) — dos SAFE, un DO NOT INSTALL por sesiones y cookies, y una voz en español que hoy no cabe en esta máquina.

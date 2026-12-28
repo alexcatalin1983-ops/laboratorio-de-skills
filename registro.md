@@ -48,6 +48,9 @@
 | 33 | muse-xkit | Lectura de X sin cuenta vía intermediarios | 2026-12-28 | 100 | CAUTION | No instalado tal cual: sin cookies de X, pero lee vía FxEmbed/Nitter y niveles sin clave de terceros, difunde cada búsqueda a 7+ servicios y choca con los términos de X. [Artículo](articulos/otra-lista-viral-4-proyectos-auditados.md) | Gratis sin tarjeta; gastos ocultos opt-in | No: no ejecutado contra X |
 | 34 | ui-ux-pro-max-skill | Skill de diseño anti estética IA con base de datos local | 2026-12-28 | 58 principal; 100 subskill design | DO NOT INSTALL el paquete | No instalado: el instalador mete 7 skills, una pide claves de APIs de imagen y el repo trae MCP @latest preaprobados; solo la principal reducida sería CAUTION. [Artículo](articulos/otra-lista-viral-4-proyectos-auditados.md) | Principal gratis MIT; design con claves de pago potencial | No: buscador no ejecutado |
 
+| 35 | MotionPrompt (dxstudio.dev/prompts) | Galería y repo dxstudiobiz-oss/awesome-ai-video-prompts de prompts de vídeo | 2026-12-28 | 0/100 en su MCP | CAUTION de uso | No instalado ni copiado: 22.816 entradas pero 14.772 prompts únicos según su manifiesto; inspiración de estructuras sí, replicar virales, personas realistas o marcas no. [Artículo](articulos/prompts-de-video-22816-que-hay-de-verdad.md) | Galería gratis sin registro ni tarjeta; PDF Top 50 de pago y enlaces de afiliado | Documental: manifiesto y repo leídos; rastreadores no verificados |
+| 36 | Repo open-saas-dire... de la lista viral | Enlace recortado que prometía 22.816 vídeos, 30 modelos y 13 fuentes | 2026-12-28 | No aplica | No localizado | La organización open-saas-directory no tiene repos de prompts; las cifras pertenecen a la entrada 35. [Artículo](articulos/prompts-de-video-22816-que-hay-de-verdad.md) | — | No |
+
 ## Catálogos revisados como fuente de descubrimiento
 
 - **awesome-muse-connectors** (GitHub, Anil-matcha): catálogo comunitario no oficial de 150 conectores y 13 plantillas. Útil para descubrir, no como garantía: cada candidato se escanea antes de tocarlo. En domótica, diez conectores salieron CAUTION (35–49/100) porque controlan dispositivos reales; en finanzas, Alpha Vantage (7/100), Equibles (15/100) y Wise solo lectura (7/100) salieron SAFE, y BankBridge DO NOT INSTALL (54/100) por dar acceso a bancos vía un tercero desconocido.
@@ -93,6 +96,8 @@
 32. [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) *(commit auditado: `82a3d7e4468ecdb07bdbb6e53fcf49a0188776f8`)*
 33. [muse-xkit](https://github.com/Jonnyhlkw/muse-xkit) *(commit auditado: `72602c6dbecf3ae7927119e6e5e00788a8701705`)*
 34. [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) *(commit auditado: `336a501bafa5d34c3d91f39b45d35636d410252b`)*
+35. [MotionPrompt](https://dxstudio.dev/prompts/) y su repo [dxstudiobiz-oss/awesome-ai-video-prompts](https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts) *(commit auditado: `ada0817f818aee8c9a2eb58530556b14fe055863`; manifiesto del catálogo `20261224a`)*
+36. Repo `open-saas-dire...` no localizado; la organización [open-saas-directory](https://github.com/open-saas-directory/awesome-saas-directory) no contiene prompts de vídeo
 
 ## Pendiente de completar
 
