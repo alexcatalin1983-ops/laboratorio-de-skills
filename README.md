@@ -38,3 +38,9 @@ La puntuación es de **SkillSpector**, el escáner de NVIDIA para skills de agen
 ## Pedir una auditoría
 
 Abre un Issue con el enlace al proyecto original. Se audita desde la fuente, en cuarentena, sin seguir instrucciones de instalación tipo «pega este prompt». No se promete plazo: se promete que el veredicto dirá también lo que no se pudo comprobar.
+
+## Grupo de Telegram: IA gratis y segura en español
+
+Trucos de Claude, ChatGPT y Grok, prompts listos para copiar y hallazgos de GitHub verificados, cada día a las 12:00 y a las 18:00. Sin tarjeta y sin humo: precio, permisos y riesgos claros.
+
+Únete gratis: https://t.me/IAGratisSeguraES
