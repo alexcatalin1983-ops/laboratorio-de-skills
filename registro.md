@@ -51,6 +51,12 @@
 | 35 | MotionPrompt (dxstudio.dev/prompts) | Galería y repo dxstudiobiz-oss/awesome-ai-video-prompts de prompts de vídeo | 2026-12-28 | 0/100 en su MCP | CAUTION de uso | No instalado ni copiado: 22.816 entradas pero 14.772 prompts únicos según su manifiesto; inspiración de estructuras sí, replicar virales, personas realistas o marcas no. [Artículo](articulos/prompts-de-video-22816-que-hay-de-verdad.md) | Galería gratis sin registro ni tarjeta; PDF Top 50 de pago y enlaces de afiliado | Documental: manifiesto y repo leídos; rastreadores no verificados |
 | 36 | Repo open-saas-dire... de la lista viral | Enlace recortado que prometía 22.816 vídeos, 30 modelos y 13 fuentes | 2026-12-28 | No aplica | No localizado | La organización open-saas-directory no tiene repos de prompts; las cifras pertenecen a la entrada 35. [Artículo](articulos/prompts-de-video-22816-que-hay-de-verdad.md) | — | No |
 
+| 37 | SkillAnvil | CLI y extensión de TheGhost-s para auditar skills SKILL.md | 2026-12-29 | 100 superficie; 0 ejemplo | CAUTION | No instalado: el 100 es casi todo falso positivo de sus reglas/tests/docs; escribe al sincronizar/comprimir/empaquetar, extensión con acceso a catálogos, npx sin fijar y Pro de pago. [Artículo](articulos/tanda-noche-29-dic-5-skills-auditadas.md) | CLI MIT gratis sin tarjeta; Pro 19/129 $ | Documental e inspección; CLI no ejecutada |
+| 38 | Cognitive Fusion free checks | 14 skills de gobernanza IA de djaredj | 2026-12-29 | 7 máximo (14 skills) | CAUTION por licencia | No instaladas: solo texto sin scripts ni red, pero CC BY-NC-ND prohíbe adaptar/traducir y cada check enlaza kit de pago; npx skills add sin fijar en README. [Artículo](articulos/tanda-noche-29-dic-5-skills-auditadas.md) | Gratis sin tarjeta; kits 97-197 $ | Documental: 14 skills leídas; ninguna ejecutada |
+| 39 | SaaS Website Redesign Skill | Skill de rahulloyal para rediseñar webs raspando la marca | 2026-12-29 | 34 | CAUTION | No instalada: sin archivo de licencia y ordena extraer logo/fotos/textos de terceros; solo texto y capturas. [Artículo](articulos/tanda-noche-29-dic-5-skills-auditadas.md) | Gratis sin tarjeta, sin licencia clara | Documental; ninguna web raspada |
+| 40 | Three.js game rendering skills | 14 skills de marginsystems para juegos Three.js | 2026-12-29 | 0-22 (14 skills) | CAUTION selectivo | No instalado el paquete: npx threejs-skills sin fijar, scripts que descargan activos Poly Haven/Hugging Face y mención a MCP GPU en nube; copiar solo la necesaria. [Artículo](articulos/tanda-noche-29-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta; paquete opcional 29 $ | Documental; instalador y scripts no ejecutados |
+| 41 | Coder Eval | Marco de UiPath para evaluar agentes y skills | 2026-12-29 | 0-21 (6 skills del plugin) | CAUTION | No instalado: superficie del plugin escaneada, no el repo entero; exige claves de API y pagar ejecuciones del modelo, sandbox fuerte solo con Docker. [Artículo](articulos/tanda-noche-29-dic-5-skills-auditadas.md) | Apache 2.0 gratis sin tarjeta; ejecuciones según modelo | Documental; ninguna evaluación ejecutada |
+
 ## Catálogos revisados como fuente de descubrimiento
 
 - **awesome-muse-connectors** (GitHub, Anil-matcha): catálogo comunitario no oficial de 150 conectores y 13 plantillas. Útil para descubrir, no como garantía: cada candidato se escanea antes de tocarlo. En domótica, diez conectores salieron CAUTION (35–49/100) porque controlan dispositivos reales; en finanzas, Alpha Vantage (7/100), Equibles (15/100) y Wise solo lectura (7/100) salieron SAFE, y BankBridge DO NOT INSTALL (54/100) por dar acceso a bancos vía un tercero desconocido.
@@ -98,6 +104,12 @@
 34. [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) *(commit auditado: `336a501bafa5d34c3d91f39b45d35636d410252b`)*
 35. [MotionPrompt](https://dxstudio.dev/prompts/) y su repo [dxstudiobiz-oss/awesome-ai-video-prompts](https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts) *(commit auditado: `ada0817f818aee8c9a2eb58530556b14fe055863`; manifiesto del catálogo `20261224a`)*
 36. Repo `open-saas-dire...` no localizado; la organización [open-saas-directory](https://github.com/open-saas-directory/awesome-saas-directory) no contiene prompts de vídeo
+
+37. [SkillAnvil](https://github.com/TheGhost-s/skillanvil) *(commit auditado: `8d8292aa01cdc07035b5ccd9d945ba8b7dc4577c`)*
+38. [Cognitive Fusion free checks](https://github.com/djaredj/cognitive-fusion-free-checks) *(commit auditado: `99f6725f30bcfabad57b4aa23eaca844573c367d`)*
+39. [SaaS Website Redesign Skill](https://github.com/rahulloyal/saas-website-redesign-skill) *(commit auditado: `059595a8bc15655227a9ec4f863060cad9af3c87`)*
+40. [Three.js game rendering skills](https://github.com/marginsystems/threejs-game-rendering) *(commit auditado: `2406012a70f9e6839942035ef25893f9e13da339`)*
+41. [Coder Eval](https://github.com/UiPath/coder_eval) *(commit auditado: `ceeb2c153f88fd2583ec030a9d7a560d28e8f2bb`)*
 
 ## Pendiente de completar
 

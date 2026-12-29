@@ -23,6 +23,8 @@ La puntuación es de **SkillSpector**, el escáner de NVIDIA para skills de agen
 
 ## Últimos artículos
 
+- [Tanda de noche del 29 de diciembre: 5 skills y herramientas auditadas](articulos/tanda-noche-29-dic-5-skills-auditadas.md) — ninguna SAFE limpia: un escáner marcado 100/100 por sus propias reglas, una licencia que prohíbe adaptar, una skill sin licencia que raspa marcas ajenas, un instalador sin fijar y un evaluador que gasta claves de modelos.
+
 - [22.816 prompts de vídeo: qué hay de verdad tras la cifra](articulos/prompts-de-video-22816-que-hay-de-verdad.md) — 14.772 prompts únicos, un enlace viral que no existe y por qué replicar no es lo mismo que inspirarse.
 
 - [Otra lista viral auditada: GPU gratis, control del navegador, leer X sin cuenta y diseño anti-IA](articulos/otra-lista-viral-4-proyectos-auditados.md) — ninguno SAFE tal cual: permisos amplios, telemetría por defecto, intermediarios y un instalador que mete de más.
