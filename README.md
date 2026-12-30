@@ -23,6 +23,8 @@ La puntuación es de **SkillSpector**, el escáner de NVIDIA para skills de agen
 
 ## Últimos artículos
 
+- [Tanda de tarde del 30 de diciembre: 5 skills y herramientas auditadas](articulos/tanda-tarde-30-dic-5-skills-auditadas.md) — ninguna SAFE limpia: dos 100/100 de falsos positivos, una skill que borra tus datos enviándolos, y medir instrucciones pagando modelo.
+
 - [Tanda de mañana del 30 de diciembre: 5 skills y herramientas auditadas, con tres pruebas reales](articulos/tanda-manana-30-dic-5-skills-auditadas.md) — ninguna SAFE limpia con su instalador: tres cifras de 84-100/100 son sobre todo falsos positivos de escáneres, y las candidatas útiles son cazar la letra pequeña y ver instrucciones ocultas en local.
 
 - [Tanda de noche del 29 de diciembre: 5 skills y herramientas auditadas](articulos/tanda-noche-29-dic-5-skills-auditadas.md) — ninguna SAFE limpia: un escáner marcado 100/100 por sus propias reglas, una licencia que prohíbe adaptar, una skill sin licencia que raspa marcas ajenas, un instalador sin fijar y un evaluador que gasta claves de modelos.

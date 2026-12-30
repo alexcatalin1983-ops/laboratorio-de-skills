@@ -63,6 +63,12 @@
 | 45 | ai-site-check | CLI y MCP de kenblack322 para revisar webs antes de lanzar | 2026-12-30 | 100 | CAUTION | No instalado: falsos positivos de detector, pero npx sin fijar, descarga Playwright, peticiones a la web y DNS, cabeceras con secretos opcionales y MCP remoto de terceros. [Artículo](articulos/tanda-manana-30-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta ni clave | No: documental; falta prueba con versión fijada en web propia |
 | 46 | agent-migrations | Skills de AJambla para migrar Pydantic 1-2 y React 18-19 | 2026-12-30 | 100 | CAUTION selectivo | No instalado: ruido de docs/fixtures; detectores stdlib de solo lectura, pero codemods npx @latest que reescriben código e instalación sin fijar. [Artículo](articulos/tanda-manana-30-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta | Sí, aislada: detector halló 11 errores y 4 avisos en su fixture; ningún codemod ejecutado |
 
+| 47 | data-broker-opt-out | Skill de ghostayame para borrar datos personales de brokers | 2026-12-30 | 21 | CAUTION | No instalada: solo texto, pero envía datos personales a brokers, carga la lista de un tercero sin fijar y pide navegador/correo con sesión; pensada para EE. UU. [Artículo](articulos/tanda-tarde-30-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta; Chrome recomendado de pago según README | No: documental; falta prueba con datos ficticios |
+| 48 | repo-ready | CLI de AtiaAbk para auditar carpetas y repos antes de abrirlos | 2026-12-30 | 100 | CAUTION | No instalado: 100 casi todo falso positivo de detector; cero dependencias, pero descarga ZIP de GitHub, UI local 127.0.0.1 y botón que crea archivos. [Artículo](articulos/tanda-tarde-30-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta | No: documental; falta prueba en carpeta de juguete |
+| 49 | no-slop | Skill de ItzYourHacker de respuestas cortas y cambios pequeños | 2026-12-30 | 40 | CAUTION de uso | No instalada: skill solo texto de 547 palabras; avisos por npx skills sin fijar en README. Candidata a adaptar copiando a mano. [Artículo](articulos/tanda-tarde-30-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta | No: documental; benchmark del autor no reproducido |
+| 50 | agent-ablate | CLI de portdeveloper de ablación A/B de AGENTS.md y SKILL.md | 2026-12-30 | 100 | CAUTION | No instalado: mayoría de avisos sobre informes de benchmark; lanza agentes autenticados, shell del verificador, worktrees y gasta modelo por ensayo. [Artículo](articulos/tanda-tarde-30-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta; ejecuciones según modelo | No: documental; falta prueba con presupuesto cerrado |
+| 51 | elemental-agent-skills | 3 skills de frankchu91: principios, objetivos e investigación | 2026-12-30 | 85 | CAUTION | No instalado: avisos sobre README/tests; instalador con rm -rf de destino, comprobador stdlib sin red. Copiar a mano. [Artículo](articulos/tanda-tarde-30-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta | No: documental; instalador y comprobador no ejecutados |
+
 ## Catálogos revisados como fuente de descubrimiento
 
 - **awesome-muse-connectors** (GitHub, Anil-matcha): catálogo comunitario no oficial de 150 conectores y 13 plantillas. Útil para descubrir, no como garantía: cada candidato se escanea antes de tocarlo. En domótica, diez conectores salieron CAUTION (35–49/100) porque controlan dispositivos reales; en finanzas, Alpha Vantage (7/100), Equibles (15/100) y Wise solo lectura (7/100) salieron SAFE, y BankBridge DO NOT INSTALL (54/100) por dar acceso a bancos vía un tercero desconocido.
@@ -122,6 +128,13 @@
 44. [Skills Radar](https://github.com/yoonj-dev/skills-radar) *(commit auditado: `43b67178a3391dba12033252d06f934a11225f03`)*
 45. [ai-site-check](https://github.com/kenblack322/ai-site-check) *(commit auditado: `8b89de49d6b462cc6af2a41036811bd5a7ff45eb`)*
 46. [agent-migrations](https://github.com/AJambla/agent-migrations) *(commit auditado: `a1760c3c2ef65aa70135684e77b6dd8263d0d5b2`)*
+
+
+47. [data-broker-opt-out](https://github.com/ghostayame/data-broker-opt-out-skill) *(commit auditado: `49c5d88bd4df0e4bacc684add8b2eced01d14f06`)*
+48. [repo-ready](https://github.com/AtiaAbk/repo-ready) *(commit auditado: `937d6746469b21bb4328c7dfb709c6ba43f96b43`)*
+49. [no-slop](https://github.com/ItzYourHacker/no-slop) *(commit auditado: `95c371b740c6e2e8bc2ec3d80d419aec3b253e37`)*
+50. [agent-ablate](https://github.com/portdeveloper/agent-ablate) *(commit auditado: `40554c934fe46150856c15962156a8eb9f9aab01`)*
+51. [elemental-agent-skills](https://github.com/frankchu91/elemental-agent-skills) *(commit auditado: `0f5c49a581be891b50426ff5b3d81a0001ae62b2`)*
 
 ## Pendiente de completar
 
