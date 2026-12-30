@@ -69,6 +69,12 @@
 | 50 | agent-ablate | CLI de portdeveloper de ablación A/B de AGENTS.md y SKILL.md | 2026-12-30 | 100 | CAUTION | No instalado: mayoría de avisos sobre informes de benchmark; lanza agentes autenticados, shell del verificador, worktrees y gasta modelo por ensayo. [Artículo](articulos/tanda-tarde-30-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta; ejecuciones según modelo | No: documental; falta prueba con presupuesto cerrado |
 | 51 | elemental-agent-skills | 3 skills de frankchu91: principios, objetivos e investigación | 2026-12-30 | 85 | CAUTION | No instalado: avisos sobre README/tests; instalador con rm -rf de destino, comprobador stdlib sin red. Copiar a mano. [Artículo](articulos/tanda-tarde-30-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta | No: documental; instalador y comprobador no ejecutados |
 
+| 52 | SkillBlock | Skill y CLI de chen9965 para cazar anuncios ocultos en skills | 2026-12-30 | 100 | CAUTION | No instalado: falsos positivos de detector; CLI que escanea carpetas de skills, limpia reescribiendo con copia, clona remotos y hook que filtra salida; npx sin fijar. [Artículo](articulos/tanda-noche-30-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta ni claves | No: documental; falta prueba solo lectura |
+| 53 | mcp-skill-gate | Linter y puerta CI de xiaoyuCR7 para SKILL.md y MCP | 2026-12-30 | 100 | CAUTION | No instalado: avisos sobre reglas/ejemplos/workflows; pip/uvx sin fijar, --fix que reescribe y evaluación en vivo con claves y gasto. [Artículo](articulos/tanda-noche-30-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta; eval según modelo | No: documental |
+| 54 | muse-hard-lessons-skills | 10 skills de OatruDev nacidas de fallos reales | 2026-12-30 | 100 | CAUTION de uso | No instaladas: solo texto sin código ni instalador, 100 casi todo falso positivo; uso con otros modelos y correo exige adaptar. Copiar a mano. [Artículo](articulos/tanda-noche-30-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta | No: documental y medición |
+| 55 | SKILLZ | Skill de stevefaulkner de ARIA en HTML según W3C | 2026-12-30 | 12 | SAFE | No instalada: solo texto y corredor local stdlib que lee; licencia GPL-3.0. [Artículo](articulos/tanda-noche-30-dic-5-skills-auditadas.md) | Gratis sin tarjeta, GPL-3.0 | No: documental; falta contraste real |
+| 56 | is-agent-ready | CLI Rust y skill de erkamyaman para webs legibles por agentes | 2026-12-30 | 0 skill / 10 npm (repo completo sin terminar) | CAUTION | No instalado: npx sin fijar con binario nativo, peticiones y DNS a terceros, modo activo que se registra y citas con claves de pago. [Artículo](articulos/tanda-noche-30-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta; citas según proveedor | No: documental, escaneo parcial |
+
 ## Catálogos revisados como fuente de descubrimiento
 
 - **awesome-muse-connectors** (GitHub, Anil-matcha): catálogo comunitario no oficial de 150 conectores y 13 plantillas. Útil para descubrir, no como garantía: cada candidato se escanea antes de tocarlo. En domótica, diez conectores salieron CAUTION (35–49/100) porque controlan dispositivos reales; en finanzas, Alpha Vantage (7/100), Equibles (15/100) y Wise solo lectura (7/100) salieron SAFE, y BankBridge DO NOT INSTALL (54/100) por dar acceso a bancos vía un tercero desconocido.
@@ -135,6 +141,12 @@
 49. [no-slop](https://github.com/ItzYourHacker/no-slop) *(commit auditado: `95c371b740c6e2e8bc2ec3d80d419aec3b253e37`)*
 50. [agent-ablate](https://github.com/portdeveloper/agent-ablate) *(commit auditado: `40554c934fe46150856c15962156a8eb9f9aab01`)*
 51. [elemental-agent-skills](https://github.com/frankchu91/elemental-agent-skills) *(commit auditado: `0f5c49a581be891b50426ff5b3d81a0001ae62b2`)*
+
+52. [SkillBlock](https://github.com/chen9965/skillblock) *(commit auditado: `58bbed975d1fc50819ddf9be045de63ab7d68cdb`)*
+53. [mcp-skill-gate](https://github.com/xiaoyuCR7/mcp-skill-gate) *(commit auditado: `ebf0c238048604d8fe588821d54f84ff081da451`)*
+54. [muse-hard-lessons-skills](https://github.com/OatruDev/muse-hard-lessons-skills) *(commit auditado: `76235cf9e19d985601e0b6d46398565101628499`)*
+55. [SKILLZ](https://github.com/stevefaulkner/SKILLZ) *(commit auditado: `0add56dc08b10a6c26f6ca91c3fbbcd2e1cbfeb9`)*
+56. [is-agent-ready](https://github.com/erkamyaman/is-agent-ready) *(commit auditado: `db6e84204fd3c9e1daa1d13e287480e17aae6883`)*
 
 ## Pendiente de completar
 
