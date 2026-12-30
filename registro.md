@@ -57,6 +57,12 @@
 | 40 | Three.js game rendering skills | 14 skills de marginsystems para juegos Three.js | 2026-12-29 | 0-22 (14 skills) | CAUTION selectivo | No instalado el paquete: npx threejs-skills sin fijar, scripts que descargan activos Poly Haven/Hugging Face y mención a MCP GPU en nube; copiar solo la necesaria. [Artículo](articulos/tanda-noche-29-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta; paquete opcional 29 $ | Documental; instalador y scripts no ejecutados |
 | 41 | Coder Eval | Marco de UiPath para evaluar agentes y skills | 2026-12-29 | 0-21 (6 skills del plugin) | CAUTION | No instalado: superficie del plugin escaneada, no el repo entero; exige claves de API y pagar ejecuciones del modelo, sandbox fuerte solo con Docker. [Artículo](articulos/tanda-noche-29-dic-5-skills-auditadas.md) | Apache 2.0 gratis sin tarjeta; ejecuciones según modelo | Documental; ninguna evaluación ejecutada |
 
+| 42 | Fine-Print Radar | Skill de jyj117 para cazar letra pequeña antes de pagar | 2026-12-30 | 12 | CAUTION de uso | No instalada: solo texto sin scripts ni red; el aviso es el npx skills add sin fijar y el ZIP latest de su README. Candidata a adaptar al español copiando la carpeta a mano. [Artículo](articulos/tanda-manana-30-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta | Documental y de medición; no probada contra una página real |
+| 43 | Undertext | Escáner local de xyvara de instrucciones ocultas en skills | 2026-12-30 | 100 | CAUTION | No instalado: el 100 es casi todo falso positivo de sus reglas/tests/ejemplo; sin red ni dependencias en el código inspeccionado. Usar copia local, no pegar texto privado en su demo. [Artículo](articulos/tanda-manana-30-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta | Sí, aislada en cuarentena: tests 12/12 sin red; demo web no probada |
+| 44 | Skills Radar | Vigilante de cambios SKILL.md de yoonj-dev con RSS | 2026-12-30 | 84 | CAUTION por licencia | No instalado: 434 de 452 avisos son ruido sobre su JSON de cambios; sin archivo de licencia y su Actions pide escritura y usa token. Leer su feed sí, copiar código no. [Artículo](articulos/tanda-manana-30-dic-5-skills-auditadas.md) | Gratis sin tarjeta | Sí, aislada: tests fixture 6/6 sin red; vigilante contra API no ejecutado |
+| 45 | ai-site-check | CLI y MCP de kenblack322 para revisar webs antes de lanzar | 2026-12-30 | 100 | CAUTION | No instalado: falsos positivos de detector, pero npx sin fijar, descarga Playwright, peticiones a la web y DNS, cabeceras con secretos opcionales y MCP remoto de terceros. [Artículo](articulos/tanda-manana-30-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta ni clave | No: documental; falta prueba con versión fijada en web propia |
+| 46 | agent-migrations | Skills de AJambla para migrar Pydantic 1-2 y React 18-19 | 2026-12-30 | 100 | CAUTION selectivo | No instalado: ruido de docs/fixtures; detectores stdlib de solo lectura, pero codemods npx @latest que reescriben código e instalación sin fijar. [Artículo](articulos/tanda-manana-30-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta | Sí, aislada: detector halló 11 errores y 4 avisos en su fixture; ningún codemod ejecutado |
+
 ## Catálogos revisados como fuente de descubrimiento
 
 - **awesome-muse-connectors** (GitHub, Anil-matcha): catálogo comunitario no oficial de 150 conectores y 13 plantillas. Útil para descubrir, no como garantía: cada candidato se escanea antes de tocarlo. En domótica, diez conectores salieron CAUTION (35–49/100) porque controlan dispositivos reales; en finanzas, Alpha Vantage (7/100), Equibles (15/100) y Wise solo lectura (7/100) salieron SAFE, y BankBridge DO NOT INSTALL (54/100) por dar acceso a bancos vía un tercero desconocido.
@@ -110,6 +116,12 @@
 39. [SaaS Website Redesign Skill](https://github.com/rahulloyal/saas-website-redesign-skill) *(commit auditado: `059595a8bc15655227a9ec4f863060cad9af3c87`)*
 40. [Three.js game rendering skills](https://github.com/marginsystems/threejs-game-rendering) *(commit auditado: `2406012a70f9e6839942035ef25893f9e13da339`)*
 41. [Coder Eval](https://github.com/UiPath/coder_eval) *(commit auditado: `ceeb2c153f88fd2583ec030a9d7a560d28e8f2bb`)*
+
+42. [Fine-Print Radar](https://github.com/jyj117/fine-print-radar) *(commit auditado: `fd4494bacedcb83e3c0f8c9b5471e1f8cb34f9e6`)*
+43. [Undertext](https://github.com/xyvara/undertext) *(commit auditado: `140e0280df2199306d3c5eaac4f271f04c5983cc`)*
+44. [Skills Radar](https://github.com/yoonj-dev/skills-radar) *(commit auditado: `43b67178a3391dba12033252d06f934a11225f03`)*
+45. [ai-site-check](https://github.com/kenblack322/ai-site-check) *(commit auditado: `8b89de49d6b462cc6af2a41036811bd5a7ff45eb`)*
+46. [agent-migrations](https://github.com/AJambla/agent-migrations) *(commit auditado: `a1760c3c2ef65aa70135684e77b6dd8263d0d5b2`)*
 
 ## Pendiente de completar
 
