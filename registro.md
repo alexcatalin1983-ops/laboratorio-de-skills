@@ -80,6 +80,11 @@
 | 59 | skillreach | Auditor de alcanzabilidad de Gabzkk para skills | 2026-12-31 | 100 | CAUTION | No instalado: 100 sobre todo fixtures y especificación; consulta OSV, caché en carpeta personal, Bun y sandbox opt-in que ejecuta código ajeno enjaulado. [Artículo](articulos/tanda-manana-31-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta | No: documental; falta pasada offline |
 | 60 | e-rechnung-de | Skill de Vanish-pixel para factura electrónica alemana | 2026-12-31 | 33 | CAUTION | No instalada: dependencias >= sin fijar y primera validación clona reglas (una sin etiqueta) a ~/.cache; offline solo después; no es factura española. [Artículo](articulos/tanda-manana-31-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta | No: documental |
 | 61 | seo-audit-skill (SEOmator) | CLI, app y skill SEO de seo-skills | 2026-12-31 | 37 superficie skill | CAUTION | No instalado: repo de 1.562 archivos sin escaneo completo; npx -y sin fijar, peticiones y render de webs, MCP --allow-private y token local del panel. [Artículo](articulos/tanda-manana-31-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta | No: documental, escaneo parcial |
+| 62 | skillhawk | Escáner sin dependencias de Berserk-hub150 para skills y MCP | 2026-12-31 | 100 repo / 9 src | CAUTION | No instalado: 100 sobre fixtures/lab peligrosos a propósito; src pequeño sin dependencias, clona repos remotos al escanear URL y escribe SARIF si se pide. [Artículo](articulos/tanda-tarde-31-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta ni clave | No: documental; falta prueba en skill de juguete |
+| 63 | ratchet | Compilador de reglas AGENTS.md a hooks de itsthecsguy | 2026-12-31 | 97 examples / 100 scripts (repo sin terminar) | CAUTION | No instalado: falsos positivos por prohibir npx; hooks que deniegan por defecto, curl|sh con SHA-256/atestación y autoactualización. [Artículo](articulos/tanda-tarde-31-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta | No: documental; falta modo shadow en repo de juguete |
+| 64 | sports-skills | 33 skills deportivas y de mercados de machina-sports | 2026-12-31 | 100 skills / 12 opt-in (repo sin terminar) | CAUTION selectivo | No instalado: npx/pip sin fijar, red a APIs, apuestas y pago por llamada x402; skill opt-in de trading mueve dinero, no instalarla. [Artículo](articulos/tanda-tarde-31-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta; pago por llamada opcional | No: documental |
+| 65 | ai-research-skills | Catálogo de 18 skills de investigación de WenyuChiou | 2026-12-31 | 47 scripts | CAUTION | No instalado: deploy.sh clona otros repos y escribe en carpetas de agentes; pip -U sin fijar y login NotebookLM opcional. [Artículo](articulos/tanda-tarde-31-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta | No: documental; falta --dry-run y auditar skill canónica |
+| 66 | MotionSites claude-skill | 4 skills web cinematográficas de Motionsites-AI | 2026-12-31 | 74 skills | CAUTION | No instalado: npx y Playwright sin fijar, licencia partida (media/ejemplos no MIT) y muestra de Unlimited de pago. [Artículo](articulos/tanda-tarde-31-dic-5-skills-auditadas.md) | Gratis sin tarjeta; Unlimited de pago | No: documental |
 
 
 ## Catálogos revisados como fuente de descubrimiento
@@ -160,6 +165,12 @@
 59. [skillreach](https://github.com/Gabzkk/skillreach) *(commit auditado: `cd41e717975982f8137d4f45f95044f054a0e240`)*
 60. [e-rechnung-de](https://github.com/Vanish-pixel/e-rechnung-de) *(commit auditado: `5faf6edb4ee183f1509f1f2ecbdc98596492fd79`)*
 61. [seo-audit-skill](https://github.com/seo-skills/seo-audit-skill) *(commit auditado: `7bcc4653399b53040c1653e78e480f4999b0be2b`)*
+
+62. [skillhawk](https://github.com/Berserk-hub150/skillhawk) *(commit auditado: `fe385ff46a294fdd2c46a4fadd2cefb47b4a39a8`)*
+63. [ratchet](https://github.com/itsthecsguy/ratchet) *(commit auditado: `5073dbd52b30805ee511efd364f9bf625ce5c146`)*
+64. [sports-skills](https://github.com/machina-sports/sports-skills) *(commit auditado: `7f23ce078b9d993dcdf041343a7032db75fc69b2`)*
+65. [ai-research-skills](https://github.com/WenyuChiou/ai-research-skills) *(commit auditado: `8f7cca4b42d7bbf1ffec07ac2329e7d8535d8ffb`)*
+66. [MotionSites claude-skill](https://github.com/Motionsites-AI/claude-skill) *(commit auditado: `325d8ba22464cd21de405968d17f7bf1e4ab22ac`)*
 
 ## Pendiente de completar
 

@@ -23,6 +23,8 @@ La puntuación es de **SkillSpector**, el escáner de NVIDIA para skills de agen
 
 ## Últimos artículos
 
+- [Tanda de tarde del 31 de diciembre: 5 skills y herramientas auditadas](articulos/tanda-tarde-31-dic-5-skills-auditadas.md) — ninguna SAFE tal cual: un escáner marcado por sus ejemplos, hooks con veto, datos deportivos con puerta al dinero y diseños gratis con licencia partida.
+
 - [Tanda de mañana del 31 de diciembre: 5 skills y herramientas auditadas](articulos/tanda-manana-31-dic-5-skills-auditadas.md) — ninguna SAFE tal cual: contabilidad que sí caza duplicados, accesibilidad con envío externo opcional y un auditor SEO sin fijar.
 
 - [Tanda de noche del 30 de diciembre: 5 skills y herramientas auditadas](articulos/tanda-noche-30-dic-5-skills-auditadas.md) — una SAFE (ARIA en HTML, GPL) y tres 100/100 que son sobre todo falsos positivos; el riesgo real, en instaladores sin fijar y modos activos.
