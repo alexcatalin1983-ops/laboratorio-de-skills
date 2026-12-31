@@ -85,6 +85,11 @@
 | 64 | sports-skills | 33 skills deportivas y de mercados de machina-sports | 2026-12-31 | 100 skills / 12 opt-in (repo sin terminar) | CAUTION selectivo | No instalado: npx/pip sin fijar, red a APIs, apuestas y pago por llamada x402; skill opt-in de trading mueve dinero, no instalarla. [Artículo](articulos/tanda-tarde-31-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta; pago por llamada opcional | No: documental |
 | 65 | ai-research-skills | Catálogo de 18 skills de investigación de WenyuChiou | 2026-12-31 | 47 scripts | CAUTION | No instalado: deploy.sh clona otros repos y escribe en carpetas de agentes; pip -U sin fijar y login NotebookLM opcional. [Artículo](articulos/tanda-tarde-31-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta | No: documental; falta --dry-run y auditar skill canónica |
 | 66 | MotionSites claude-skill | 4 skills web cinematográficas de Motionsites-AI | 2026-12-31 | 74 skills | CAUTION | No instalado: npx y Playwright sin fijar, licencia partida (media/ejemplos no MIT) y muestra de Unlimited de pago. [Artículo](articulos/tanda-tarde-31-dic-5-skills-auditadas.md) | Gratis sin tarjeta; Unlimited de pago | No: documental |
+| 67 | coding-agent-skills | 4 skills de código de KazKozDev para Claude Code y Codex | 2026-12-31 | 100 repo / 0-17 superficies | SAFE selectivo | No instaladas: el 100 cae en un fixture de evaluación con clave de ejemplo; superficies 11/0/0/17. Copiar skills sin evals. [Artículo](articulos/tanda-noche-31-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta | Sí: check_readme.py en juguete, 0 errores, sin red |
+| 68 | agent-workflow (awf) | Motor de flujos con auditoría de LinRds, CLI y MCP | 2026-12-31 | 100 repo / 68 src | CAUTION | No instalado: ejecuta validadores/runners definidos por ti y flag opt-in --allow-unsafe-auto-approve (off por defecto). [Artículo](articulos/tanda-noche-31-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta | Sí: solo --help sin instalar; sin flujos |
+| 69 | skillpatch | GitHub Action de RiCSaucd contra skills caducadas | 2026-12-31 | 100 repo / 0 src | CAUTION | No instalada: 100 sobre bundle dist y skills .cursor ajenas; pide contents/PR write, fijar a @main hasta v1 y sin licencia declarada. [Artículo](articulos/tanda-noche-31-dic-5-skills-auditadas.md) | Gratis sin tarjeta; minutos de Actions | Sí: plan local con fixtures, sin red ni token |
+| 70 | sweat (Sweat Hub) | Hub local de shorastes para sincronizar 13 agentes | 2026-12-31 | 100 repo, cobertura 80 % | CAUTION | No instalado: lee/escribe configs de agentes, instala skills/MCP (npx/uvx/Docker), UI local con proxy y autoactualización; cero telemetría documentado. [Artículo](articulos/tanda-noche-31-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta | No: documental; falta perfil desechable |
+| 71 | identifier-grounding | Skill de mrzaepudin40 contra identificadores inventados | 2026-12-31 | 18 | SAFE | No instalada: avisos de redacción en texto que prohíbe actuar sin comprobar; único código, validador local. [Artículo](articulos/tanda-noche-31-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta | Sí: validador OK en cuarentena |
 
 
 ## Catálogos revisados como fuente de descubrimiento
@@ -171,6 +176,11 @@
 64. [sports-skills](https://github.com/machina-sports/sports-skills) *(commit auditado: `7f23ce078b9d993dcdf041343a7032db75fc69b2`)*
 65. [ai-research-skills](https://github.com/WenyuChiou/ai-research-skills) *(commit auditado: `8f7cca4b42d7bbf1ffec07ac2329e7d8535d8ffb`)*
 66. [MotionSites claude-skill](https://github.com/Motionsites-AI/claude-skill) *(commit auditado: `325d8ba22464cd21de405968d17f7bf1e4ab22ac`)*
+67. [coding-agent-skills](https://github.com/KazKozDev/coding-agent-skills) *(commit auditado: `9d9a7168f7405417de4780c2038ec6bd586bb429`)*
+68. [agent-workflow](https://github.com/LinRds/agent-workflow) *(commit auditado: `a5fae86b79be06f1aed65812e5a6f8dc7ca0d7f4`)*
+69. [skillpatch](https://github.com/RiCSaucd/skillpatch) *(commit auditado: `d4441b94456252239c9f63b82f1eef8b76da9247`)*
+70. [sweat](https://github.com/shorastes/sweat) *(commit auditado: `4f897a3b4d2e7ab4375eb55d8e4dcd56913312b7`)*
+71. [identifier-grounding](https://github.com/mrzaepudin40/agent-skill-identifier-grounding) *(commit auditado: `dde4209bbee68e29f73c0d14ed383bd84b8b711d`)*
 
 ## Pendiente de completar
 
