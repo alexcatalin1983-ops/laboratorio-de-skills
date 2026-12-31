@@ -75,6 +75,13 @@
 | 55 | SKILLZ | Skill de stevefaulkner de ARIA en HTML según W3C | 2026-12-30 | 12 | SAFE | No instalada: solo texto y corredor local stdlib que lee; licencia GPL-3.0. [Artículo](articulos/tanda-noche-30-dic-5-skills-auditadas.md) | Gratis sin tarjeta, GPL-3.0 | No: documental; falta contraste real |
 | 56 | is-agent-ready | CLI Rust y skill de erkamyaman para webs legibles por agentes | 2026-12-30 | 0 skill / 10 npm (repo completo sin terminar) | CAUTION | No instalado: npx sin fijar con binario nativo, peticiones y DNS a terceros, modo activo que se registra y citas con claves de pago. [Artículo](articulos/tanda-noche-30-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta; citas según proveedor | No: documental, escaneo parcial |
 
+| 57 | accessibility-agents | 113 skills WCAG de Community-Access con hooks y MCP | 2026-12-31 | 15-25 superficie (repo completo sin terminar en 180 s) | CAUTION selectivo | No instalado el paquete: hooks que bloquean ediciones, MCP con npx -y sin fijar y herramientas GLOW que envían documentos a letitglow.app; copiar una skill sin hooks ni GLOW. [Artículo](articulos/tanda-manana-31-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta; GLOW con términos propios | No: documental, escaneo parcial |
+| 58 | ap-skills | 12 skills contables de EmptySpacesAI para cuentas por pagar | 2026-12-31 | 56 | CAUTION | No instaladas: 56 casi todo falso positivo repetido; npx sin fijar, openpyxl sin fijar, datos financieros sensibles y línea promocional en el informe; varias de normativa de EE. UU. [Artículo](articulos/tanda-manana-31-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta | Sí, aislada: duplicados en muestra, 6 hallazgos y 10.350,50 en segundas copias |
+| 59 | skillreach | Auditor de alcanzabilidad de Gabzkk para skills | 2026-12-31 | 100 | CAUTION | No instalado: 100 sobre todo fixtures y especificación; consulta OSV, caché en carpeta personal, Bun y sandbox opt-in que ejecuta código ajeno enjaulado. [Artículo](articulos/tanda-manana-31-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta | No: documental; falta pasada offline |
+| 60 | e-rechnung-de | Skill de Vanish-pixel para factura electrónica alemana | 2026-12-31 | 33 | CAUTION | No instalada: dependencias >= sin fijar y primera validación clona reglas (una sin etiqueta) a ~/.cache; offline solo después; no es factura española. [Artículo](articulos/tanda-manana-31-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta | No: documental |
+| 61 | seo-audit-skill (SEOmator) | CLI, app y skill SEO de seo-skills | 2026-12-31 | 37 superficie skill | CAUTION | No instalado: repo de 1.562 archivos sin escaneo completo; npx -y sin fijar, peticiones y render de webs, MCP --allow-private y token local del panel. [Artículo](articulos/tanda-manana-31-dic-5-skills-auditadas.md) | MIT gratis sin tarjeta | No: documental, escaneo parcial |
+
+
 ## Catálogos revisados como fuente de descubrimiento
 
 - **awesome-muse-connectors** (GitHub, Anil-matcha): catálogo comunitario no oficial de 150 conectores y 13 plantillas. Útil para descubrir, no como garantía: cada candidato se escanea antes de tocarlo. En domótica, diez conectores salieron CAUTION (35–49/100) porque controlan dispositivos reales; en finanzas, Alpha Vantage (7/100), Equibles (15/100) y Wise solo lectura (7/100) salieron SAFE, y BankBridge DO NOT INSTALL (54/100) por dar acceso a bancos vía un tercero desconocido.
@@ -147,6 +154,12 @@
 54. [muse-hard-lessons-skills](https://github.com/OatruDev/muse-hard-lessons-skills) *(commit auditado: `76235cf9e19d985601e0b6d46398565101628499`)*
 55. [SKILLZ](https://github.com/stevefaulkner/SKILLZ) *(commit auditado: `0add56dc08b10a6c26f6ca91c3fbbcd2e1cbfeb9`)*
 56. [is-agent-ready](https://github.com/erkamyaman/is-agent-ready) *(commit auditado: `db6e84204fd3c9e1daa1d13e287480e17aae6883`)*
+
+57. [accessibility-agents](https://github.com/Community-Access/accessibility-agents) *(commit auditado: `a538edc9edfb98cdd8bae96d6b79542874b478f7`)*
+58. [ap-skills](https://github.com/EmptySpacesAI/ap-skills) *(commit auditado: `1ea69001f242393b65d80666d76f1696f483a236`)*
+59. [skillreach](https://github.com/Gabzkk/skillreach) *(commit auditado: `cd41e717975982f8137d4f45f95044f054a0e240`)*
+60. [e-rechnung-de](https://github.com/Vanish-pixel/e-rechnung-de) *(commit auditado: `5faf6edb4ee183f1509f1f2ecbdc98596492fd79`)*
+61. [seo-audit-skill](https://github.com/seo-skills/seo-audit-skill) *(commit auditado: `7bcc4653399b53040c1653e78e480f4999b0be2b`)*
 
 ## Pendiente de completar
 
