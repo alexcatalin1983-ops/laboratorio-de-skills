@@ -23,6 +23,8 @@ La puntuación es de **SkillSpector**, el escáner de NVIDIA para skills de agen
 
 ## Últimos artículos
 
+- [Tanda de tarde del 1 de enero: 2 prompts listos para copiar y 3 noticias de IA verificadas](articulos/tanda-tarde-1-ene-prompts-y-noticias-ia.md) — nuevo formato: Grok 5 en beta cerrada, River-1-Base con pesos abiertos que no es un chat, la API de Gemini Flash al doble desde hoy y dos prompts MIT probados.
+
 - [Tanda de mañana del 1 de enero: 5 skills y herramientas auditadas](articulos/tanda-manana-1-ene-5-skills-auditadas.md) — una SAFE, tres CAUTION y una skill de seguridad sin escáner: un 100/100 de diccionario y un 45/100 que esconde un repo incompleto.
 
 - [Tanda de noche del 31 de diciembre: 5 skills y herramientas auditadas](articulos/tanda-noche-31-dic-5-skills-auditadas.md) — dos SAFE y tres CAUTION: no inventar identificadores, skills de código con un 100 de examen, flujos con flag de autoaprobación, una Action sin licencia y un hub que sincroniza 13 agentes.
@@ -58,10 +60,3 @@ Abre un Issue con el enlace al proyecto original. Se audita desde la fuente, en 
 Trucos de Claude, ChatGPT y Grok, prompts listos para copiar y hallazgos de GitHub verificados, cada día a las 12:00 y a las 18:00. Sin tarjeta y sin humo: precio, permisos y riesgos claros.
 
 Únete gratis: https://t.me/IAGratisSeguraES
-
-## Enciclopedia de la IA en español
-
-Ya está publicada nuestra enciclopedia de la IA en español, gratis y segura, hecha con Muse: prompts listos para copiar (vídeos, apps, webs, fotos y canciones), skills y conectores explicados y reglas para no caer en trampas.
-
-- Guía completa: https://ia-gratis-y-segura.lovable.app
-- Todos los enlaces: https://muse.ai/s/pagina-de-enlaces-de-alexandru-xjj6xqxlxq9xjxvxrxr/7leAyBJPB6iUemKbDdxmYvepeXVAa2T82ey97Xkcanc
