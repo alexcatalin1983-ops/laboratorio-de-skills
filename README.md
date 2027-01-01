@@ -23,6 +23,8 @@ La puntuación es de **SkillSpector**, el escáner de NVIDIA para skills de agen
 
 ## Últimos artículos
 
+- [Tanda de mañana del 1 de enero: 5 skills y herramientas auditadas](articulos/tanda-manana-1-ene-5-skills-auditadas.md) — una SAFE, tres CAUTION y una skill de seguridad sin escáner: un 100/100 de diccionario y un 45/100 que esconde un repo incompleto.
+
 - [Tanda de noche del 31 de diciembre: 5 skills y herramientas auditadas](articulos/tanda-noche-31-dic-5-skills-auditadas.md) — dos SAFE y tres CAUTION: no inventar identificadores, skills de código con un 100 de examen, flujos con flag de autoaprobación, una Action sin licencia y un hub que sincroniza 13 agentes.
 
 - [Tanda de tarde del 31 de diciembre: 5 skills y herramientas auditadas](articulos/tanda-tarde-31-dic-5-skills-auditadas.md) — ninguna SAFE tal cual: un escáner marcado por sus ejemplos, hooks con veto, datos deportivos con puerta al dinero y diseños gratis con licencia partida.

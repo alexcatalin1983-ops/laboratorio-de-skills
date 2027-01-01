@@ -182,6 +182,18 @@
 70. [sweat](https://github.com/shorastes/sweat) *(commit auditado: `4f897a3b4d2e7ab4375eb55d8e4dcd56913312b7`)*
 71. [identifier-grounding](https://github.com/mrzaepudin40/agent-skill-identifier-grounding) *(commit auditado: `dde4209bbee68e29f73c0d14ed383bd84b8b711d`)*
 
+72. [pre-ship-secrets-check](https://github.com/baadshah7704/pre-ship-secrets-check) *(commit auditado: `6a7dfa4cef11e67ce8359dceea94e46a65d2d0fa`)*
+73. [slim-ctx](https://github.com/GreatJack12/slim-ctx) *(commit auditado: `46416026e8f5d98980e079990f1e3db840e4dfec`)*
+74. [agentlint](https://github.com/oskerine/agentlint) *(commit auditado: `b73ed180d786f43a54e1f16a29f23cfe3f781398`)*
+75. [sawalgate](https://github.com/techaurah/sawalgate) *(commit auditado: `900c1ab6fbac99c957e8a2c15a996b5d9c185f0c`)*
+76. [freekithub-skill](https://github.com/richardor/freekithub-skill) *(commit auditado: `c77db3a3c833b73af5c5d9ad8f4331b8b806a03d`)*
+
+| 72 | pre-ship-secrets-check | Skill de baadshah7704 contra secretos filtrados | 2027-01-01 | 45 | DO NOT INSTALL | No instalada: el repo trae solo LICENSE, README y SKILL.md; el escáner prometido scripts/scan_secrets.py no existe y el README empuja a packs de 15 $. [Artículo](articulos/tanda-manana-1-ene-5-skills-auditadas.md) | MIT gratis en GitHub; packs 15 $ | Sí: el script prometido no existe, salida 2 |
+| 73 | slim-ctx | CLI/MCP de GreatJack12 que comprime salida de comandos | 2027-01-01 | 27, cobertura 51,5 % | CAUTION | No instalado: instalador npx sin fijar escribe configs de 18 herramientas, hook automático opcional, guarda última salida en ~/.slim-ctx y actualizador consulta GitHub. [Artículo](articulos/tanda-manana-1-ene-5-skills-auditadas.md) | MIT gratis sin tarjeta | Sí: tubería de juguete con error, íntegra, sin guardar |
+| 74 | agentlint | Linter de oskerine para AGENTS.md/CLAUDE.md/SKILL.md | 2027-01-01 | 100, cobertura 87,8 % | CAUTION selectivo | No instalado: el 100 es falso positivo (palabra self-update en lista y docstring); riesgo real, npx/uvx sin fijar. Sin claves ni telemetría. [Artículo](articulos/tanda-manana-1-ene-5-skills-auditadas.md) | MIT gratis sin tarjeta | Sí: Python en juguete cazó ruta y script inexistentes |
+| 75 | sawalgate | Auditor de techaurah de idioma en skills | 2027-01-01 | 13 | SAFE | No instalado: solo lectura, sin red; avisos en sus tests. Alcance urdu/hindi, no español. [Artículo](articulos/tanda-manana-1-ene-5-skills-auditadas.md) | MIT gratis sin tarjeta | Sí: ejemplos bueno 0 hallazgos, malo 2 altos |
+| 76 | freekithub-skill | Skill/MCP de richardor para 80 herramientas web | 2027-01-01 | 52, cobertura 86,7 % | CAUTION | No instalado: MCP remoto envía argumentos a freekithub.com; npx sin fijar en la skill; local stdio sin dependencias. [Artículo](articulos/tanda-manana-1-ene-5-skills-auditadas.md) | MIT gratis según README, sin cuenta | Sí: suite local 8/8 sin red; remoto sin probar |
+
 ## Pendiente de completar
 
 1. Confirmar los enlaces de las entradas 14 y 15 contra la cuarentena y completar la versión o commit exacto de cada entrada.
