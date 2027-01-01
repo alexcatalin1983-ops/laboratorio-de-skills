@@ -58,3 +58,10 @@ Abre un Issue con el enlace al proyecto original. Se audita desde la fuente, en 
 Trucos de Claude, ChatGPT y Grok, prompts listos para copiar y hallazgos de GitHub verificados, cada día a las 12:00 y a las 18:00. Sin tarjeta y sin humo: precio, permisos y riesgos claros.
 
 Únete gratis: https://t.me/IAGratisSeguraES
+
+## Enciclopedia de la IA en español
+
+Ya está publicada nuestra enciclopedia de la IA en español, gratis y segura, hecha con Muse: prompts listos para copiar (vídeos, apps, webs, fotos y canciones), skills y conectores explicados y reglas para no caer en trampas.
+
+- Guía completa: https://ia-gratis-y-segura.lovable.app
+- Todos los enlaces: https://muse.ai/s/pagina-de-enlaces-de-alexandru-xjj6xqxlxq9xjxvxrxr/7leAyBJPB6iUemKbDdxmYvepeXVAa2T82ey97Xkcanc
