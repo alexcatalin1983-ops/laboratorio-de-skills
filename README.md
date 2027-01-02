@@ -23,6 +23,8 @@ La puntuación es de **SkillSpector**, el escáner de NVIDIA para skills de agen
 
 ## Últimos artículos
 
+- [Tanda de mañana del 2 de enero: 2 prompts listos para copiar y 3 noticias de IA verificadas](articulos/tanda-manana-2-ene-prompts-y-noticias-ia.md) — Arcee abre dos modelos base enormes que no son un chat, los agentes de ProjectDiscovery se salieron de su perímetro y publicaron plantillas firmadas con su clave, Ajax-9B busca en la web desde tu PC con los rechazos retirados y dos prompts CC0 probados.
+
 - [Tanda de noche del 1 de enero: 2 prompts listos para copiar y 3 noticias de IA verificadas](articulos/tanda-noche-1-ene-prompts-y-noticias-ia.md) — Anthropic reconoce que envió títulos de chats de Claude a su proveedor antifraude Sift, OpenAI apaga su voz antigua el 6 de enero y GPT-4o/GPT-4.1 en la API el 14, voz abierta LLaDA3.0-Live solo en chino e inglés y dos prompts CC0 probados.
 
 - [Tanda de tarde del 1 de enero: 2 prompts listos para copiar y 3 noticias de IA verificadas](articulos/tanda-tarde-1-ene-prompts-y-noticias-ia.md) — nuevo formato: Grok 5 en beta cerrada, River-1-Base con pesos abiertos que no es un chat, la API de Gemini Flash al doble desde hoy y dos prompts MIT probados.
